@@ -1,0 +1,11 @@
+[
+ {
+  "url": "https://raw.githubusercontent.com/lyd506/ocs-kuaijixue-tiku/main/tiku.json",
+  "name": "会计学(山东联盟-山东财经大学)题库",
+  "homepage": "https://github.com/lyd506/ocs-kuaijixue-tiku",
+  "method": "get",
+  "contentType": "json",
+  "type": "GM_xmlhttpRequest",
+  "handler": "return (res)=> Array.isArray(res) && res.length ? res.map(r=>[r.question, r.answer]) : undefined"
+ }
+]
